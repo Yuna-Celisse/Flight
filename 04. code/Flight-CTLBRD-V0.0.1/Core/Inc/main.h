@@ -57,6 +57,15 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define BUZZER_Pin GPIO_PIN_2
+#define BUZZER_GPIO_Port GPIOE
+#define MPU9250_INT_Pin GPIO_PIN_1
+#define MPU9250_INT_GPIO_Port GPIOA
+#define MPU9250_INT_EXTI_IRQn EXTI1_IRQn
+#define MPU9250_CS_Pin GPIO_PIN_4
+#define MPU9250_CS_GPIO_Port GPIOA
+#define STATUS_LED_Pin GPIO_PIN_1
+#define STATUS_LED_GPIO_Port GPIOE
 
 /* USER CODE BEGIN Private defines */
 

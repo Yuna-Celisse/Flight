@@ -34,6 +34,18 @@ extern "C" {
 
 /* USER CODE BEGIN Private defines */
 
+/* MPU9250 */
+#define MPU9250_CS_PIN       GPIO_PIN_4
+#define MPU9250_CS_PORT      GPIOA
+#define MPU9250_INT_PIN      GPIO_PIN_1
+#define MPU9250_INT_PORT     GPIOA
+
+/* Status */
+#define STATUS_LED_PIN       GPIO_PIN_1
+#define STATUS_LED_PORT      GPIOE
+#define BUZZER_PIN           GPIO_PIN_2
+#define BUZZER_PORT          GPIOE
+
 /* USER CODE END Private defines */
 
 void MX_GPIO_Init(void);
