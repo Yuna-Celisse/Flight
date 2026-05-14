@@ -1,0 +1,24 @@
+--cpu=Cortex-M4.fp.sp
+"flight-ctlbrd-v0.0.1\startup_stm32f407xx.o"
+"flight-ctlbrd-v0.0.1\main.o"
+"flight-ctlbrd-v0.0.1\gpio.o"
+"flight-ctlbrd-v0.0.1\stm32f4xx_it.o"
+"flight-ctlbrd-v0.0.1\stm32f4xx_hal_msp.o"
+"flight-ctlbrd-v0.0.1\stm32f4xx_hal_rcc.o"
+"flight-ctlbrd-v0.0.1\stm32f4xx_hal_rcc_ex.o"
+"flight-ctlbrd-v0.0.1\stm32f4xx_hal_flash.o"
+"flight-ctlbrd-v0.0.1\stm32f4xx_hal_flash_ex.o"
+"flight-ctlbrd-v0.0.1\stm32f4xx_hal_flash_ramfunc.o"
+"flight-ctlbrd-v0.0.1\stm32f4xx_hal_gpio.o"
+"flight-ctlbrd-v0.0.1\stm32f4xx_hal_dma_ex.o"
+"flight-ctlbrd-v0.0.1\stm32f4xx_hal_dma.o"
+"flight-ctlbrd-v0.0.1\stm32f4xx_hal_pwr.o"
+"flight-ctlbrd-v0.0.1\stm32f4xx_hal_pwr_ex.o"
+"flight-ctlbrd-v0.0.1\stm32f4xx_hal_cortex.o"
+"flight-ctlbrd-v0.0.1\stm32f4xx_hal.o"
+"flight-ctlbrd-v0.0.1\stm32f4xx_hal_exti.o"
+"flight-ctlbrd-v0.0.1\system_stm32f4xx.o"
+--strict --scatter "Flight-CTLBRD-V0.0.1\Flight-CTLBRD-V0_0_1.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Flight-CTLBRD-V0_0_1.map" -o Flight-CTLBRD-V0.0.1\Flight-CTLBRD-V0_0_1.axf

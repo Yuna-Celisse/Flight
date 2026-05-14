@@ -1,0 +1,52 @@
+# Build outputs
+*.o
+*.d
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.out
+
+# Keil uVision user files
+*.uvoptx
+*.uvopt
+*.uvguix*
+*.uvgui*
+
+# Keil/ARM build folders and artifacts
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+MDK-ARM/**/Flash/
+MDK-ARM/**/Debug/
+MDK-ARM/**/Release/
+MDK-ARM/**/Output/
+MDK-ARM/**/RTE/_*
+MDK-ARM/**/RTE/Device/_*
+MDK-ARM/**/RTE/Device/*/Flash
+MDK-ARM/**/RTE/Device/*/Debug
+MDK-ARM/**/RTE/Device/*/Release
+MDK-ARM/**/RTE/Device/*/Output
+MDK-ARM/**/RTE/Device/*/RTE_Components.h
+MDK-ARM/**/RTE/Device/*/*.scvd
+MDK-ARM/**/RTE/Device/*/*.dbgconf
+MDK-ARM/**/RTE/Device/*/*.icf
+MDK-ARM/**/RTE/Device/*/*.sct
+MDK-ARM/**/RTE/Device/*/*.map
+MDK-ARM/**/RTE/Device/*/*.axf
+MDK-ARM/**/RTE/Device/*/*.htm
+MDK-ARM/**/RTE/Device/*/*.lnp
+MDK-ARM/**/RTE/Device/*/*.dep
+MDK-ARM/**/RTE/Device/*/*.d
+MDK-ARM/**/RTE/Device/*/*.o
+
+# Editor/OS noise
+*.swp
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Optional: user-specific settings
+.vscode/
